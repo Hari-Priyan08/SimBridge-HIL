@@ -1,10 +1,10 @@
 <div align="center">
 
-# ESP8266 × Webots
+# SimBridge · ESP8266 × Webots
 
 **Four buttons. One controller. Two robots.**
 
-[![NodeMCU and Python](https://github.com/Hari-Priyan08/ESP8266-Webots/actions/workflows/check.yml/badge.svg)](https://github.com/Hari-Priyan08/ESP8266-Webots/actions/workflows/check.yml)
+[![NodeMCU and Python](https://github.com/Hari-Priyan08/SimBridge-HIL/actions/workflows/check.yml/badge.svg)](https://github.com/Hari-Priyan08/SimBridge-HIL/actions/workflows/check.yml)
 ![Webots](https://img.shields.io/badge/Webots-R2025a-265487)
 ![Serial](https://img.shields.io/badge/USB_serial-115200-14776e)
 
@@ -26,8 +26,8 @@ The ESP8266 handles the buttons. A laptop runs the Python bridge and Webots phys
 Install **Webots R2025a** with Python 3.12 available to Webots. Clone the entire project so the controllers stay beside the worlds. Webots may need internet access on first launch to load the Cyberbotics models.
 
 ```sh
-git clone https://github.com/Hari-Priyan08/ESP8266-Webots.git
-cd ESP8266-Webots
+git clone https://github.com/Hari-Priyan08/SimBridge-HIL.git
+cd SimBridge-HIL
 python -m unittest discover -v
 ```
 
