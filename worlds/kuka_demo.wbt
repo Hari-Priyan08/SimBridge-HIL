@@ -1,0 +1,111 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/kuka/youbot/protos/Youbot.proto"
+WorldInfo {
+  info [
+    "Simulation of the KUKA youBot robot."
+    "This model includes an accurate and fast simulation of the Meccanum wheels."
+    "The robot can be equiped with various sensors (including the Microsoft Kinect) and configured with zero, one or two arms."
+  ]
+  title "KUKA youBot"
+  basicTimeStep 16
+  contactProperties [
+    ContactProperties {
+      material1 "InteriorWheelMat"
+      coulombFriction [
+        0, 2, 0
+      ]
+      frictionRotation -0.785398 0
+      bounce 0
+      forceDependentSlip [
+        10, 0
+      ]
+    }
+    ContactProperties {
+      material1 "ExteriorWheelMat"
+      coulombFriction [
+        0, 2, 0
+      ]
+      frictionRotation 0.785398 0
+      bounce 0
+      forceDependentSlip [
+        10, 0
+      ]
+    }
+  ]
+}
+
+Viewpoint {
+  orientation -0.08823040069404674 -0.417153427527512 0.9045432075337346 5.255193293834736
+  position -0.7119120111024351 1.5450707877576382 0.9112999221918632
+  follow "youBot"
+}
+Background { skyColor [ 0.24 0.35 0.5 ] }
+DirectionalLight { direction -0.5 -0.3 -1 intensity 2 }
+DirectionalLight { direction 0.4 0.7 -1 intensity 1 }
+Solid {
+ translation 0 0 -0.05
+ children [ Shape { appearance PBRAppearance {baseColor 0.21 0.32 0.41 roughness 0.8 metalness 0} geometry DEF FLOOR Box {size 14 14 0.1} } ]
+ boundingObject USE FLOOR
+}
+Pose {translation -6.0 0 0 children [Shape {appearance DEF GRID0 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -6.0 0 children [Shape {appearance USE GRID0 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -5.5 0 0 children [Shape {appearance DEF GRID1 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -5.5 0 children [Shape {appearance USE GRID1 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -5.0 0 0 children [Shape {appearance DEF GRID2 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -5.0 0 children [Shape {appearance USE GRID2 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -4.5 0 0 children [Shape {appearance DEF GRID3 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -4.5 0 children [Shape {appearance USE GRID3 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -4.0 0 0 children [Shape {appearance DEF GRID4 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -4.0 0 children [Shape {appearance USE GRID4 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -3.5 0 0 children [Shape {appearance DEF GRID5 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -3.5 0 children [Shape {appearance USE GRID5 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -3.0 0 0 children [Shape {appearance DEF GRID6 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -3.0 0 children [Shape {appearance USE GRID6 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -2.5 0 0 children [Shape {appearance DEF GRID7 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -2.5 0 children [Shape {appearance USE GRID7 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -2.0 0 0 children [Shape {appearance DEF GRID8 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -2.0 0 children [Shape {appearance USE GRID8 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -1.5 0 0 children [Shape {appearance DEF GRID9 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -1.5 0 children [Shape {appearance USE GRID9 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -1.0 0 0 children [Shape {appearance DEF GRID10 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -1.0 0 children [Shape {appearance USE GRID10 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation -0.5 0 0 children [Shape {appearance DEF GRID11 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 -0.5 0 children [Shape {appearance USE GRID11 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 0.0 0 0 children [Shape {appearance DEF GRID12 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 0.0 0 children [Shape {appearance USE GRID12 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 0.5 0 0 children [Shape {appearance DEF GRID13 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 0.5 0 children [Shape {appearance USE GRID13 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 1.0 0 0 children [Shape {appearance DEF GRID14 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 1.0 0 children [Shape {appearance USE GRID14 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 1.5 0 0 children [Shape {appearance DEF GRID15 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 1.5 0 children [Shape {appearance USE GRID15 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 2.0 0 0 children [Shape {appearance DEF GRID16 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 2.0 0 children [Shape {appearance USE GRID16 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 2.5 0 0 children [Shape {appearance DEF GRID17 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 2.5 0 children [Shape {appearance USE GRID17 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 3.0 0 0 children [Shape {appearance DEF GRID18 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 3.0 0 children [Shape {appearance USE GRID18 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 3.5 0 0 children [Shape {appearance DEF GRID19 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 3.5 0 children [Shape {appearance USE GRID19 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 4.0 0 0 children [Shape {appearance DEF GRID20 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 4.0 0 children [Shape {appearance USE GRID20 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 4.5 0 0 children [Shape {appearance DEF GRID21 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 4.5 0 children [Shape {appearance USE GRID21 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 5.0 0 0 children [Shape {appearance DEF GRID22 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 5.0 0 children [Shape {appearance USE GRID22 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 5.5 0 0 children [Shape {appearance DEF GRID23 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 5.5 0 children [Shape {appearance USE GRID23 geometry Box {size 14 0.006 0.001} }]}
+Pose {translation 6.0 0 0 children [Shape {appearance DEF GRID24 PBRAppearance {baseColor 0.44 0.61 0.74 metalness 0} geometry Box {size 0.006 14 0.001} }]}
+Pose {translation 0 6.0 0 children [Shape {appearance USE GRID24 geometry Box {size 14 0.006 0.001} }]}
+
+Youbot {
+  controller "pilot"
+  supervisor TRUE
+  customData "kuka"
+  controllerArgs [ "demo" ]
+  translation 0 0 0.102838
+
+}
+
+Robot { controller "observer" customData "kuka" children [ Camera { translation -0.86 1.34 1.07 rotation 0.1897755596852722 0.4137960319458609 -0.8903696316092555 0.9512941481854441 name "scene" width 960 height 720 fieldOfView 0.84 } ] }
+

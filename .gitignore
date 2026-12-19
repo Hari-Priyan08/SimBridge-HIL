@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.log
+*.wbproj
+offline/
+*_offline.wbt
+*.retry
+*.test
+*.out
+*.sim
+*.camera
+*.final
