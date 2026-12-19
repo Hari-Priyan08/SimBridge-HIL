@@ -1,0 +1,17 @@
+name: NodeMCU and Python
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Compile for NodeMCU
+        run: |
+          URL=https://arduino.esp8266.com/stable/package_esp8266com_index.json
+          arduino-cli core update-index --additional-urls "$URL"
+          arduino-cli core install esp8266:esp8266@3.1.2 --additional-urls "$URL"
+          arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2 firmware/buttons
+      - run: python3 -m compileall -q controllers && python3 -m unittest discover -v
